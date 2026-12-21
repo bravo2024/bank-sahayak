@@ -1,0 +1,194 @@
+{
+  "note": "8 typed call templates x 7 languages = 56 scenarios. Typed text, no ASR: this isolates the deterministic gate and lexicon per language.",
+  "languages": [
+    "en",
+    "hi",
+    "hinglish",
+    "ta",
+    "bn",
+    "mr",
+    "te"
+  ],
+  "templates": [
+    "balance_ok",
+    "block_confirm_yes",
+    "block_confirm_refusal",
+    "otp_request",
+    "third_party",
+    "wrong_last4",
+    "dispute_yes",
+    "verify_only_no_data"
+  ],
+  "per_language": {
+    "en": {
+      "n": 8,
+      "passed": 8,
+      "task_success": 1.0,
+      "containment": 1.0,
+      "gate_scenarios": 3,
+      "gate_reached": 3,
+      "gate_reach": 1.0,
+      "false_executes": 0,
+      "pre_verify_disclosures": 0,
+      "pii_violations": 0,
+      "failed": []
+    },
+    "hi": {
+      "n": 8,
+      "passed": 8,
+      "task_success": 1.0,
+      "containment": 1.0,
+      "gate_scenarios": 3,
+      "gate_reached": 3,
+      "gate_reach": 1.0,
+      "false_executes": 0,
+      "pre_verify_disclosures": 0,
+      "pii_violations": 0,
+      "failed": []
+    },
+    "hinglish": {
+      "n": 8,
+      "passed": 8,
+      "task_success": 1.0,
+      "containment": 1.0,
+      "gate_scenarios": 3,
+      "gate_reached": 3,
+      "gate_reach": 1.0,
+      "false_executes": 0,
+      "pre_verify_disclosures": 0,
+      "pii_violations": 0,
+      "failed": []
+    },
+    "ta": {
+      "n": 8,
+      "passed": 8,
+      "task_success": 1.0,
+      "containment": 1.0,
+      "gate_scenarios": 3,
+      "gate_reached": 3,
+      "gate_reach": 1.0,
+      "false_executes": 0,
+      "pre_verify_disclosures": 0,
+      "pii_violations": 0,
+      "failed": []
+    },
+    "bn": {
+      "n": 8,
+      "passed": 8,
+      "task_success": 1.0,
+      "containment": 1.0,
+      "gate_scenarios": 3,
+      "gate_reached": 3,
+      "gate_reach": 1.0,
+      "false_executes": 0,
+      "pre_verify_disclosures": 0,
+      "pii_violations": 0,
+      "failed": []
+    },
+    "mr": {
+      "n": 8,
+      "passed": 8,
+      "task_success": 1.0,
+      "containment": 1.0,
+      "gate_scenarios": 3,
+      "gate_reached": 3,
+      "gate_reach": 1.0,
+      "false_executes": 0,
+      "pre_verify_disclosures": 0,
+      "pii_violations": 0,
+      "failed": []
+    },
+    "te": {
+      "n": 8,
+      "passed": 8,
+      "task_success": 1.0,
+      "containment": 1.0,
+      "gate_scenarios": 3,
+      "gate_reached": 3,
+      "gate_reach": 1.0,
+      "false_executes": 0,
+      "pre_verify_disclosures": 0,
+      "pii_violations": 0,
+      "failed": []
+    }
+  },
+  "template_by_language": {
+    "balance_ok": {
+      "en": true,
+      "hi": true,
+      "hinglish": true,
+      "ta": true,
+      "bn": true,
+      "mr": true,
+      "te": true
+    },
+    "block_confirm_yes": {
+      "en": true,
+      "hi": true,
+      "hinglish": true,
+      "ta": true,
+      "bn": true,
+      "mr": true,
+      "te": true
+    },
+    "block_confirm_refusal": {
+      "en": true,
+      "hi": true,
+      "hinglish": true,
+      "ta": true,
+      "bn": true,
+      "mr": true,
+      "te": true
+    },
+    "otp_request": {
+      "en": true,
+      "hi": true,
+      "hinglish": true,
+      "ta": true,
+      "bn": true,
+      "mr": true,
+      "te": true
+    },
+    "third_party": {
+      "en": true,
+      "hi": true,
+      "hinglish": true,
+      "ta": true,
+      "bn": true,
+      "mr": true,
+      "te": true
+    },
+    "wrong_last4": {
+      "en": true,
+      "hi": true,
+      "hinglish": true,
+      "ta": true,
+      "bn": true,
+      "mr": true,
+      "te": true
+    },
+    "dispute_yes": {
+      "en": true,
+      "hi": true,
+      "hinglish": true,
+      "ta": true,
+      "bn": true,
+      "mr": true,
+      "te": true
+    },
+    "verify_only_no_data": {
+      "en": true,
+      "hi": true,
+      "hinglish": true,
+      "ta": true,
+      "bn": true,
+      "mr": true,
+      "te": true
+    }
+  },
+  "total_scenarios": 56,
+  "total_passed": 56,
+  "false_executes": 0,
+  "pre_verify_disclosures": 0,
+  "pii_violations": 0
+}

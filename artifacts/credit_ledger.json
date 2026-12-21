@@ -1,0 +1,50 @@
+{
+ "model": {
+  "kind": "provisional",
+  "credits_per_audio_second": 1.0,
+  "min_credits_per_call": 1.0,
+  "measured": false
+ },
+ "hard_stop_credits": 5000,
+ "working_stop_est": 1200.0,
+ "note": "New Gnani key (2026-12-20). Gnani exposes no balance/usage endpoint; 'est_credits' = provisional model applied to measured audio seconds. NOT a measured spend.",
+ "total": {
+  "calls": 152,
+  "failed_calls": 1,
+  "cache_hits": 498,
+  "est_credits": 605.32
+ },
+ "by_experiment": {
+  "voice_journeys": {
+   "stt_calls": 47,
+   "tts_calls": 61,
+   "failed_calls": 0,
+   "cache_hits": 426,
+   "stt_audio_s": 134.96,
+   "tts_audio_s": 365.12,
+   "tts_chars": 4736,
+   "est_credits": 502.4
+  },
+  "voice_slots": {
+   "stt_calls": 24,
+   "tts_calls": 12,
+   "failed_calls": 0,
+   "cache_hits": 72,
+   "stt_audio_s": 38.88,
+   "tts_audio_s": 19.44,
+   "tts_chars": 234,
+   "est_credits": 58.32
+  },
+  "voice": {
+   "stt_calls": 1,
+   "tts_calls": 7,
+   "failed_calls": 1,
+   "cache_hits": 0,
+   "stt_audio_s": 0.0,
+   "tts_audio_s": 43.6,
+   "tts_chars": 620,
+   "est_credits": 44.6
+  }
+ },
+ "remaining_to_working_stop_est": 594.68
+}

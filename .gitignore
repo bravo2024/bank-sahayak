@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.cache/
+.env
+.streamlit/secrets.toml
+artifacts/voice_pilot_*.json
+artifacts/voice_run.log
+
+# Internal documents kept local only
+PITCH.md
+BANK_AGENT_PLAN.md
+docs/
+artifacts/quality_checklist.md
+hf_space/

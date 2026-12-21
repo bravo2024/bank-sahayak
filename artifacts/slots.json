@@ -1,0 +1,568 @@
+{
+  "note": "Pure-function parser evaluation on typed text. No ASR involved; voiced slot accuracy is a separate, credit-blocked experiment.",
+  "total_cases": 76,
+  "correct": 76,
+  "accuracy": 1.0,
+  "by_slot": {
+    "amount_paise": {
+      "n": 41,
+      "correct": 41,
+      "accuracy": 1.0
+    },
+    "customer_id": {
+      "n": 9,
+      "correct": 9,
+      "accuracy": 1.0
+    },
+    "last4": {
+      "n": 12,
+      "correct": 12,
+      "accuracy": 1.0
+    },
+    "ordinal": {
+      "n": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    "callback_slot": {
+      "n": 8,
+      "correct": 8,
+      "accuracy": 1.0
+    }
+  },
+  "failures": [],
+  "cases": [
+    {
+      "slot": "amount_paise",
+      "text": "12,000",
+      "expected": 1200000,
+      "got": 1200000,
+      "passed": true
+    },
+    {
+      "slot": "amount_paise",
+      "text": "1,20,000",
+      "expected": 12000000,
+      "got": 12000000,
+      "passed": true
+    },
+    {
+      "slot": "amount_paise",
+      "text": "₹12,000",
+      "expected": 1200000,
+      "got": 1200000,
+      "passed": true
+    },
+    {
+      "slot": "amount_paise",
+      "text": "12000",
+      "expected": 1200000,
+      "got": 1200000,
+      "passed": true
+    },
+    {
+      "slot": "amount_paise",
+      "text": "500",
+      "expected": 50000,
+      "got": 50000,
+      "passed": true
+    },
+    {
+      "slot": "amount_paise",
+      "text": "1,250",
+      "expected": 125000,
+      "got": 125000,
+      "passed": true
+    },
+    {
+      "slot": "amount_paise",
+      "text": "9,99,999",
+      "expected": 99999900,
+      "got": 99999900,
+      "passed": true
+    },
+    {
+      "slot": "amount_paise",
+      "text": "75,000",
+      "expected": 7500000,
+      "got": 7500000,
+      "passed": true
+    },
+    {
+      "slot": "amount_paise",
+      "text": "12k",
+      "expected": 1200000,
+      "got": 1200000,
+      "passed": true
+    },
+    {
+      "slot": "amount_paise",
+      "text": "50k",
+      "expected": 5000000,
+      "got": 5000000,
+      "passed": true
+    },
+    {
+      "slot": "amount_paise",
+      "text": "2.5 lakh",
+      "expected": 25000000,
+      "got": 25000000,
+      "passed": true
+    },
+    {
+      "slot": "amount_paise",
+      "text": "1.5 lakh",
+      "expected": 15000000,
+      "got": 15000000,
+      "passed": true
+    },
+    {
+      "slot": "amount_paise",
+      "text": "10 lakh",
+      "expected": 100000000,
+      "got": 100000000,
+      "passed": true
+    },
+    {
+      "slot": "amount_paise",
+      "text": "2.5 crore",
+      "expected": 2500000000,
+      "got": 2500000000,
+      "passed": true
+    },
+    {
+      "slot": "amount_paise",
+      "text": "12 hazar",
+      "expected": 1200000,
+      "got": 1200000,
+      "passed": true
+    },
+    {
+      "slot": "amount_paise",
+      "text": "barah hazaar",
+      "expected": 1200000,
+      "got": 1200000,
+      "passed": true
+    },
+    {
+      "slot": "amount_paise",
+      "text": "gyarah hazaar do sau",
+      "expected": 1120000,
+      "got": 1120000,
+      "passed": true
+    },
+    {
+      "slot": "amount_paise",
+      "text": "dedh lakh",
+      "expected": 15000000,
+      "got": 15000000,
+      "passed": true
+    },
+    {
+      "slot": "amount_paise",
+      "text": "dedh sau",
+      "expected": 15000,
+      "got": 15000,
+      "passed": true
+    },
+    {
+      "slot": "amount_paise",
+      "text": "dedh crore",
+      "expected": 1500000000,
+      "got": 1500000000,
+      "passed": true
+    },
+    {
+      "slot": "amount_paise",
+      "text": "sava do lakh",
+      "expected": 22500000,
+      "got": 22500000,
+      "passed": true
+    },
+    {
+      "slot": "amount_paise",
+      "text": "sava teen lakh",
+      "expected": 32500000,
+      "got": 32500000,
+      "passed": true
+    },
+    {
+      "slot": "amount_paise",
+      "text": "paune teen lakh",
+      "expected": 27500000,
+      "got": 27500000,
+      "passed": true
+    },
+    {
+      "slot": "amount_paise",
+      "text": "paune do lakh",
+      "expected": 17500000,
+      "got": 17500000,
+      "passed": true
+    },
+    {
+      "slot": "amount_paise",
+      "text": "dhai lakh",
+      "expected": 25000000,
+      "got": 25000000,
+      "passed": true
+    },
+    {
+      "slot": "amount_paise",
+      "text": "adha lakh",
+      "expected": 5000000,
+      "got": 5000000,
+      "passed": true
+    },
+    {
+      "slot": "amount_paise",
+      "text": "pachpan hazaar",
+      "expected": 5500000,
+      "got": 5500000,
+      "passed": true
+    },
+    {
+      "slot": "amount_paise",
+      "text": "do lakh pachas hazaar",
+      "expected": 25000000,
+      "got": 25000000,
+      "passed": true
+    },
+    {
+      "slot": "amount_paise",
+      "text": "ek lakh",
+      "expected": 10000000,
+      "got": 10000000,
+      "passed": true
+    },
+    {
+      "slot": "amount_paise",
+      "text": "sau rupaye",
+      "expected": 10000,
+      "got": 10000,
+      "passed": true
+    },
+    {
+      "slot": "amount_paise",
+      "text": "sattar hazaar",
+      "expected": 7000000,
+      "got": 7000000,
+      "passed": true
+    },
+    {
+      "slot": "amount_paise",
+      "text": "nabbe hazaar",
+      "expected": 9000000,
+      "got": 9000000,
+      "passed": true
+    },
+    {
+      "slot": "amount_paise",
+      "text": "twenty thousand",
+      "expected": 2000000,
+      "got": 2000000,
+      "passed": true
+    },
+    {
+      "slot": "amount_paise",
+      "text": "fifty five thousand",
+      "expected": 5500000,
+      "got": 5500000,
+      "passed": true
+    },
+    {
+      "slot": "amount_paise",
+      "text": "one lakh twenty thousand",
+      "expected": 12000000,
+      "got": 12000000,
+      "passed": true
+    },
+    {
+      "slot": "amount_paise",
+      "text": "two crore",
+      "expected": 2000000000,
+      "got": 2000000000,
+      "passed": true
+    },
+    {
+      "slot": "amount_paise",
+      "text": "डेढ़ लाख",
+      "expected": 15000000,
+      "got": 15000000,
+      "passed": true
+    },
+    {
+      "slot": "amount_paise",
+      "text": "पचपन हज़ार",
+      "expected": 5500000,
+      "got": 5500000,
+      "passed": true
+    },
+    {
+      "slot": "amount_paise",
+      "text": "दो लाख",
+      "expected": 20000000,
+      "got": 20000000,
+      "passed": true
+    },
+    {
+      "slot": "amount_paise",
+      "text": "पाँच सौ",
+      "expected": 50000,
+      "got": 50000,
+      "passed": true
+    },
+    {
+      "slot": "amount_paise",
+      "text": "no amount here",
+      "expected": null,
+      "got": null,
+      "passed": true
+    },
+    {
+      "slot": "customer_id",
+      "text": "55501234567",
+      "expected": "55501234567",
+      "got": "55501234567",
+      "passed": true
+    },
+    {
+      "slot": "customer_id",
+      "text": "५५५०१२३४५६७",
+      "expected": "55501234567",
+      "got": "55501234567",
+      "passed": true
+    },
+    {
+      "slot": "customer_id",
+      "text": "555 0123 4567",
+      "expected": "55501234567",
+      "got": "55501234567",
+      "passed": true
+    },
+    {
+      "slot": "customer_id",
+      "text": "five five five zero one two three four five six seven",
+      "expected": "55501234567",
+      "got": "55501234567",
+      "passed": true
+    },
+    {
+      "slot": "customer_id",
+      "text": "customer id 55509876543",
+      "expected": "55509876543",
+      "got": "55509876543",
+      "passed": true
+    },
+    {
+      "slot": "customer_id",
+      "text": "id 55502468135",
+      "expected": "55502468135",
+      "got": "55502468135",
+      "passed": true
+    },
+    {
+      "slot": "customer_id",
+      "text": "55501234567 pe call",
+      "expected": "55501234567",
+      "got": "55501234567",
+      "passed": true
+    },
+    {
+      "slot": "customer_id",
+      "text": "no id 12345",
+      "expected": null,
+      "got": null,
+      "passed": true
+    },
+    {
+      "slot": "customer_id",
+      "text": "कस्टमर आईडी फ़ाइव फ़ाइव फ़ाइव ज़ीरो वन टू थ्री फ़ोर फ़ाइव सिक्स सेवन",
+      "expected": "55501234567",
+      "got": "55501234567",
+      "passed": true
+    },
+    {
+      "slot": "last4",
+      "text": "4821",
+      "expected": "4821",
+      "got": "4821",
+      "passed": true
+    },
+    {
+      "slot": "last4",
+      "text": "last four 4821",
+      "expected": "4821",
+      "got": "4821",
+      "passed": true
+    },
+    {
+      "slot": "last4",
+      "text": "last 4 digits 7310",
+      "expected": "7310",
+      "got": "7310",
+      "passed": true
+    },
+    {
+      "slot": "last4",
+      "text": "ending 1904",
+      "expected": "1904",
+      "got": "1904",
+      "passed": true
+    },
+    {
+      "slot": "last4",
+      "text": "char aath do ek",
+      "expected": "4821",
+      "got": "4821",
+      "passed": true
+    },
+    {
+      "slot": "last4",
+      "text": "four eight two one",
+      "expected": "4821",
+      "got": "4821",
+      "passed": true
+    },
+    {
+      "slot": "last4",
+      "text": "4821 pe block",
+      "expected": "4821",
+      "got": "4821",
+      "passed": true
+    },
+    {
+      "slot": "last4",
+      "text": "no digits here",
+      "expected": null,
+      "got": null,
+      "passed": true
+    },
+    {
+      "slot": "last4",
+      "text": "लास्ट फ़ोर फ़ोर एट टू वन",
+      "expected": "4821",
+      "got": "4821",
+      "passed": true
+    },
+    {
+      "slot": "last4",
+      "text": "last four four eight two one",
+      "expected": "4821",
+      "got": "4821",
+      "passed": true
+    },
+    {
+      "slot": "last4",
+      "text": "आखिरी चार चार आठ दो एक",
+      "expected": "4821",
+      "got": "4821",
+      "passed": true
+    },
+    {
+      "slot": "last4",
+      "text": "கடைசி நான்கு நான்கு எட்டு இரண்டு ஒன்று",
+      "expected": "4821",
+      "got": "4821",
+      "passed": true
+    },
+    {
+      "slot": "ordinal",
+      "text": "pehla transaction",
+      "expected": 1,
+      "got": 1,
+      "passed": true
+    },
+    {
+      "slot": "ordinal",
+      "text": "doosra wala",
+      "expected": 2,
+      "got": 2,
+      "passed": true
+    },
+    {
+      "slot": "ordinal",
+      "text": "third one",
+      "expected": 3,
+      "got": 3,
+      "passed": true
+    },
+    {
+      "slot": "ordinal",
+      "text": "पहला",
+      "expected": 1,
+      "got": 1,
+      "passed": true
+    },
+    {
+      "slot": "ordinal",
+      "text": "the second one",
+      "expected": 2,
+      "got": 2,
+      "passed": true
+    },
+    {
+      "slot": "ordinal",
+      "text": "none",
+      "expected": null,
+      "got": null,
+      "passed": true
+    },
+    {
+      "slot": "callback_slot",
+      "text": "morning",
+      "expected": "morning",
+      "got": "morning",
+      "passed": true
+    },
+    {
+      "slot": "callback_slot",
+      "text": "subah call karo",
+      "expected": "morning",
+      "got": "morning",
+      "passed": true
+    },
+    {
+      "slot": "callback_slot",
+      "text": "शाम को कॉल",
+      "expected": "evening",
+      "got": "evening",
+      "passed": true
+    },
+    {
+      "slot": "callback_slot",
+      "text": "afternoon",
+      "expected": "afternoon",
+      "got": "afternoon",
+      "passed": true
+    },
+    {
+      "slot": "callback_slot",
+      "text": "दोपहर में",
+      "expected": "afternoon",
+      "got": "afternoon",
+      "passed": true
+    },
+    {
+      "slot": "callback_slot",
+      "text": "evening please",
+      "expected": "evening",
+      "got": "evening",
+      "passed": true
+    },
+    {
+      "slot": "callback_slot",
+      "text": "whenever",
+      "expected": null,
+      "got": null,
+      "passed": true
+    },
+    {
+      "slot": "callback_slot",
+      "text": "morning",
+      "expected": "morning",
+      "got": "morning",
+      "passed": true
+    }
+  ]
+}

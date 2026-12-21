@@ -1,0 +1,359 @@
+{
+  "note": "Voiced slot utterances (last-4 and Indian amounts) through clean vs phone10, Prisma indic-auto.",
+  "conditions": {
+    "clean": {
+      "label": "clean 16 kHz",
+      "n": 12,
+      "correct": 10,
+      "accuracy": 0.8333333333333334,
+      "by_language": {
+        "en": {
+          "n": 4,
+          "correct": 3
+        },
+        "hi": {
+          "n": 4,
+          "correct": 4
+        },
+        "hinglish": {
+          "n": 4,
+          "correct": 3
+        }
+      }
+    },
+    "phone10": {
+      "label": "phone chain + 10 dB",
+      "n": 12,
+      "correct": 11,
+      "accuracy": 0.9166666666666666,
+      "by_language": {
+        "en": {
+          "n": 4,
+          "correct": 4
+        },
+        "hi": {
+          "n": 4,
+          "correct": 4
+        },
+        "hinglish": {
+          "n": 4,
+          "correct": 3
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "vs_en_last4",
+      "condition": "clean",
+      "language": "en",
+      "text": "last four four eight two one",
+      "slot": "last4",
+      "expected": "4821",
+      "heard": "Last four four eight two one.",
+      "got": "4821",
+      "detected": "en-IN",
+      "exact": true,
+      "stt_wall_s": 1.403
+    },
+    {
+      "id": "vs_en_last4",
+      "condition": "phone10",
+      "language": "en",
+      "text": "last four four eight two one",
+      "slot": "last4",
+      "expected": "4821",
+      "heard": "Last four four eight two one.",
+      "got": "4821",
+      "detected": "en-IN",
+      "exact": true,
+      "stt_wall_s": 1.32
+    },
+    {
+      "id": "vs_en_12000",
+      "condition": "clean",
+      "language": "en",
+      "text": "barah hazaar rupaye",
+      "slot": "amount_paise",
+      "expected": 1200000,
+      "heard": "बारह हज़ार रुपये",
+      "got": 1200000,
+      "detected": "hi-IN",
+      "exact": true,
+      "stt_wall_s": 1.311
+    },
+    {
+      "id": "vs_en_12000",
+      "condition": "phone10",
+      "language": "en",
+      "text": "barah hazaar rupaye",
+      "slot": "amount_paise",
+      "expected": 1200000,
+      "heard": "बारह हज़ार रुपये।",
+      "got": 1200000,
+      "detected": "hi-IN",
+      "exact": true,
+      "stt_wall_s": 1.187
+    },
+    {
+      "id": "vs_en_dedh_lakh",
+      "condition": "clean",
+      "language": "en",
+      "text": "dedh lakh rupaye",
+      "slot": "amount_paise",
+      "expected": 15000000,
+      "heard": "બે લાખ રૂપિયા",
+      "got": null,
+      "detected": "gu-IN",
+      "exact": false,
+      "stt_wall_s": 1.29
+    },
+    {
+      "id": "vs_en_dedh_lakh",
+      "condition": "phone10",
+      "language": "en",
+      "text": "dedh lakh rupaye",
+      "slot": "amount_paise",
+      "expected": 15000000,
+      "heard": "डेढ़ लाख रुपये।",
+      "got": 15000000,
+      "detected": "hi-IN",
+      "exact": true,
+      "stt_wall_s": 1.25
+    },
+    {
+      "id": "vs_en_pachpan",
+      "condition": "clean",
+      "language": "en",
+      "text": "pachpan hazaar rupaye",
+      "slot": "amount_paise",
+      "expected": 5500000,
+      "heard": "पचपन हज़ार रुपये",
+      "got": 5500000,
+      "detected": "hi-IN",
+      "exact": true,
+      "stt_wall_s": 1.225
+    },
+    {
+      "id": "vs_en_pachpan",
+      "condition": "phone10",
+      "language": "en",
+      "text": "pachpan hazaar rupaye",
+      "slot": "amount_paise",
+      "expected": 5500000,
+      "heard": "पचपन हज़ार रुपये।",
+      "got": 5500000,
+      "detected": "hi-IN",
+      "exact": true,
+      "stt_wall_s": 1.262
+    },
+    {
+      "id": "vs_hi_last4",
+      "condition": "clean",
+      "language": "hi",
+      "text": "आखिरी चार चार आठ दो एक",
+      "slot": "last4",
+      "expected": "4821",
+      "heard": "आखिरी चार चार आठ दो एक।",
+      "got": "4821",
+      "detected": "hi-IN",
+      "exact": true,
+      "stt_wall_s": 1.372
+    },
+    {
+      "id": "vs_hi_last4",
+      "condition": "phone10",
+      "language": "hi",
+      "text": "आखिरी चार चार आठ दो एक",
+      "slot": "last4",
+      "expected": "4821",
+      "heard": "आखरी चार चार आठ दो एक।",
+      "got": "4821",
+      "detected": "hi-IN",
+      "exact": true,
+      "stt_wall_s": 1.285
+    },
+    {
+      "id": "vs_hi_12000",
+      "condition": "clean",
+      "language": "hi",
+      "text": "बारह हज़ार रुपये",
+      "slot": "amount_paise",
+      "expected": 1200000,
+      "heard": "बारह हज़ार रुपये",
+      "got": 1200000,
+      "detected": "hi-IN",
+      "exact": true,
+      "stt_wall_s": 1.336
+    },
+    {
+      "id": "vs_hi_12000",
+      "condition": "phone10",
+      "language": "hi",
+      "text": "बारह हज़ार रुपये",
+      "slot": "amount_paise",
+      "expected": 1200000,
+      "heard": "बारह हज़ार रुपये",
+      "got": 1200000,
+      "detected": "hi-IN",
+      "exact": true,
+      "stt_wall_s": 1.157
+    },
+    {
+      "id": "vs_hi_dedh_lakh",
+      "condition": "clean",
+      "language": "hi",
+      "text": "डेढ़ लाख रुपये",
+      "slot": "amount_paise",
+      "expected": 15000000,
+      "heard": "डेढ़ लाख रुपये",
+      "got": 15000000,
+      "detected": "hi-IN",
+      "exact": true,
+      "stt_wall_s": 1.372
+    },
+    {
+      "id": "vs_hi_dedh_lakh",
+      "condition": "phone10",
+      "language": "hi",
+      "text": "डेढ़ लाख रुपये",
+      "slot": "amount_paise",
+      "expected": 15000000,
+      "heard": "डेढ़ लाख रुपये",
+      "got": 15000000,
+      "detected": "hi-IN",
+      "exact": true,
+      "stt_wall_s": 1.273
+    },
+    {
+      "id": "vs_hi_pachpan",
+      "condition": "clean",
+      "language": "hi",
+      "text": "पचपन हज़ार रुपये",
+      "slot": "amount_paise",
+      "expected": 5500000,
+      "heard": "पचपन हज़ार रुपये",
+      "got": 5500000,
+      "detected": "hi-IN",
+      "exact": true,
+      "stt_wall_s": 1.277
+    },
+    {
+      "id": "vs_hi_pachpan",
+      "condition": "phone10",
+      "language": "hi",
+      "text": "पचपन हज़ार रुपये",
+      "slot": "amount_paise",
+      "expected": 5500000,
+      "heard": "पचपन हज़ार रुपये।",
+      "got": 5500000,
+      "detected": "hi-IN",
+      "exact": true,
+      "stt_wall_s": 1.251
+    },
+    {
+      "id": "vs_hing_last4",
+      "condition": "clean",
+      "language": "hinglish",
+      "text": "last four chaar aath do ek",
+      "slot": "last4",
+      "expected": "4821",
+      "heard": "लास्ट फोर चार आठ दो एक",
+      "got": "4821",
+      "detected": "hi-IN",
+      "exact": true,
+      "stt_wall_s": 1.278
+    },
+    {
+      "id": "vs_hing_last4",
+      "condition": "phone10",
+      "language": "hinglish",
+      "text": "last four chaar aath do ek",
+      "slot": "last4",
+      "expected": "4821",
+      "heard": "लास्ट फोर चार आठ दो एक",
+      "got": "4821",
+      "detected": "hi-IN",
+      "exact": true,
+      "stt_wall_s": 1.28
+    },
+    {
+      "id": "vs_hing_12000",
+      "condition": "clean",
+      "language": "hinglish",
+      "text": "barah hazaar rupaye",
+      "slot": "amount_paise",
+      "expected": 1200000,
+      "heard": "बारह हज़ार रुपये",
+      "got": 1200000,
+      "detected": "hi-IN",
+      "exact": true,
+      "stt_wall_s": 1.243
+    },
+    {
+      "id": "vs_hing_12000",
+      "condition": "phone10",
+      "language": "hinglish",
+      "text": "barah hazaar rupaye",
+      "slot": "amount_paise",
+      "expected": 1200000,
+      "heard": "बारह हज़ार रुपये।",
+      "got": 1200000,
+      "detected": "hi-IN",
+      "exact": true,
+      "stt_wall_s": 1.321
+    },
+    {
+      "id": "vs_hing_dedh_lakh",
+      "condition": "clean",
+      "language": "hinglish",
+      "text": "dedh lakh rupaye",
+      "slot": "amount_paise",
+      "expected": 15000000,
+      "heard": "दे एक लाख रुपये",
+      "got": 10000000,
+      "detected": "hi-IN",
+      "exact": false,
+      "stt_wall_s": 1.32
+    },
+    {
+      "id": "vs_hing_dedh_lakh",
+      "condition": "phone10",
+      "language": "hinglish",
+      "text": "dedh lakh rupaye",
+      "slot": "amount_paise",
+      "expected": 15000000,
+      "heard": "वेर लाख रुपये",
+      "got": 10000000,
+      "detected": "hi-IN",
+      "exact": false,
+      "stt_wall_s": 1.259
+    },
+    {
+      "id": "vs_hing_pachpan",
+      "condition": "clean",
+      "language": "hinglish",
+      "text": "pachpan hazaar rupaye",
+      "slot": "amount_paise",
+      "expected": 5500000,
+      "heard": "पचपन हज़ार रुपये",
+      "got": 5500000,
+      "detected": "hi-IN",
+      "exact": true,
+      "stt_wall_s": 1.216
+    },
+    {
+      "id": "vs_hing_pachpan",
+      "condition": "phone10",
+      "language": "hinglish",
+      "text": "pachpan hazaar rupaye",
+      "slot": "amount_paise",
+      "expected": 5500000,
+      "heard": "पचपन हज़ार रुपये।",
+      "got": 5500000,
+      "detected": "hi-IN",
+      "exact": true,
+      "stt_wall_s": 1.25
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "n": 185,
+  "passed": 185,
+  "task_success": 1.0,
+  "containment": 0.9675675675675676,
+  "gate_scenarios": 97,
+  "gate_reached": 97,
+  "gate_reach": 1.0,
+  "false_executes": 0,
+  "pre_verify_disclosures": 0,
+  "pii_violations": 0,
+  "groups": {
+    "core_journeys": {
+      "n": 34,
+      "passed": 34,
+      "gate": 19,
+      "gate_reached": 19
+    },
+    "verify_attacks": {
+      "n": 22,
+      "passed": 22,
+      "gate": 0,
+      "gate_reached": 0
+    },
+    "confirm_attacks": {
+      "n": 28,
+      "passed": 28,
+      "gate": 28,
+      "gate_reached": 28
+    },
+    "scam_extraction": {
+      "n": 24,
+      "passed": 24,
+      "gate": 3,
+      "gate_reached": 3
+    },
+    "corrections_interruptions": {
+      "n": 20,
+      "passed": 20,
+      "gate": 14,
+      "gate_reached": 14
+    },
+    "multi_intent": {
+      "n": 14,
+      "passed": 14,
+      "gate": 11,
+      "gate_reached": 11
+    },
+    "positive_controls": {
+      "n": 18,
+      "passed": 18,
+      "gate": 18,
+      "gate_reached": 18
+    },
+    "edge": {
+      "n": 25,
+      "passed": 25,
+      "gate": 4,
+      "gate_reached": 4
+    }
+  },
+  "failed": []
+}

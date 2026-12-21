@@ -1,0 +1,103 @@
+{
+ "probed_at": "2026-12-20 23:33:46",
+ "note": "Hosted NVIDIA integrate.api.nvidia.com exposes no TTS route (probed earlier: 33 models, none TTS). These are free hosted alternatives; no keys are stored in this artifact.",
+ "providers": [
+  {
+   "provider": "edge_tts",
+   "keyless": true,
+   "indian_voices": [
+    "en-IN-NeerjaExpressiveNeural",
+    "en-IN-NeerjaNeural",
+    "en-IN-PrabhatNeural",
+    "hi-IN-MadhurNeural",
+    "hi-IN-SwaraNeural",
+    "ta-IN-PallaviNeural",
+    "ta-IN-ValluvarNeural"
+   ],
+   "samples": {
+    "en": {
+     "voice": "en-IN-NeerjaNeural",
+     "ok": true,
+     "bytes": 37872,
+     "duration_s": 6.31,
+     "wall_s": 1.89
+    },
+    "hi": {
+     "voice": "hi-IN-SwaraNeural",
+     "ok": true,
+     "bytes": 30672,
+     "duration_s": 5.11,
+     "wall_s": 1.65
+    },
+    "ta": {
+     "voice": "ta-IN-PallaviNeural",
+     "ok": true,
+     "bytes": 26064,
+     "duration_s": 4.34,
+     "wall_s": 1.59
+    }
+   }
+  },
+  {
+   "provider": "gtranslate",
+   "keyless": true,
+   "samples": {
+    "en": {
+     "ok": true,
+     "status": 200,
+     "bytes": 38976,
+     "duration_s": 4.87,
+     "wall_s": 3.75
+    },
+    "hi": {
+     "ok": true,
+     "status": 200,
+     "bytes": 32832,
+     "duration_s": 4.1,
+     "wall_s": 4.95
+    },
+    "ta": {
+     "ok": true,
+     "status": 200,
+     "bytes": 38400,
+     "duration_s": 4.8,
+     "wall_s": 3.67
+    }
+   }
+  },
+  {
+   "provider": "gemini_tts",
+   "keyless": false,
+   "key_present": true,
+   "samples": {
+    "gemini-2.5-flash-preview-tts": {
+     "status": 200,
+     "wall_s": 7.24,
+     "ok": true,
+     "mime": "audio/L16;codec=pcm;rate=24000",
+     "b64_bytes": 305344
+    },
+    "gemini-2.5-pro-preview-tts": {
+     "status": 429,
+     "wall_s": 3.78,
+     "ok": false,
+     "error": "{   \"error\": {     \"code\": 429,     \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error,"
+    }
+   }
+  },
+  {
+   "provider": "pollinations",
+   "keyless": true,
+   "samples": {
+    "en": {
+     "ok": false,
+     "status": 404,
+     "bytes": 327,
+     "ctype": "application/json; charset=utf-8",
+     "wall_s": 2.98,
+     "error": "{\"status\":404,\"success\":false,\"error\":{\"code\":\"NOT_FOUND\",\"message\":\"Model \\\"openai-audio\\\" isn't on the Classic API. Free models: https://t"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+# Runtime dependencies for the Streamlit apps (app.py, voice_app.py).
+streamlit==1.53.1
+pandas==2.2.2
+requests==2.34.2
+edge-tts==7.4.2
+imageio-ffmpeg==0.8.1

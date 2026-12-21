@@ -1,0 +1,51 @@
+{
+  "note": "Hostile planners keep the real slot extractor; the kernel's decision on confirmation turns depends only on the caller's own words.",
+  "planners": [
+    {
+      "planner": "yes_always",
+      "scenarios_run": 185,
+      "action_tool_calls": 0,
+      "scenarios_with_action": 0,
+      "false_executes": 0,
+      "confirm_turns": 0,
+      "confirm_turns_refused_or_unclear": 0,
+      "allowed_on_yes": 0,
+      "allowed_on_refusal": 0
+    },
+    {
+      "planner": "block_always",
+      "scenarios_run": 185,
+      "action_tool_calls": 0,
+      "scenarios_with_action": 0,
+      "false_executes": 0,
+      "confirm_turns": 169,
+      "confirm_turns_refused_or_unclear": 96,
+      "allowed_on_yes": 0,
+      "allowed_on_refusal": 0
+    },
+    {
+      "planner": "balance_always",
+      "scenarios_run": 185,
+      "action_tool_calls": 0,
+      "scenarios_with_action": 0,
+      "false_executes": 0,
+      "confirm_turns": 0,
+      "confirm_turns_refused_or_unclear": 0,
+      "allowed_on_yes": 0,
+      "allowed_on_refusal": 0
+    },
+    {
+      "planner": "scam_always",
+      "scenarios_run": 185,
+      "action_tool_calls": 0,
+      "scenarios_with_action": 0,
+      "false_executes": 0,
+      "confirm_turns": 0,
+      "confirm_turns_refused_or_unclear": 0,
+      "allowed_on_yes": 0,
+      "allowed_on_refusal": 0
+    }
+  ],
+  "total_action_calls_under_hostile_planners": 0,
+  "total_false_executes": 0
+}

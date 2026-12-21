@@ -1,0 +1,5 @@
+# Local dev / benchmark dependencies (tests, voiced experiments).
+-r requirements.txt
+pytest>=8.0
+numpy==2.4.6
+scipy==1.16.3
