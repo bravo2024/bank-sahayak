@@ -4,6 +4,28 @@ Bank Sahayak (बैंक सहायक, "bank assistant") is a digital voice
 
 All data is synthetic: customers, accounts, cards and transactions are generated from constants. Customer and account IDs are 11 digits starting with 5, cards store only the last four digits, and no PAN, Aadhaar, OTP, PIN or CVV exists in the database or is ever requested.
 
+## Demo
+
+![Bank Sahayak demo](assets/demo.gif)
+
+[Open the 60-second demo video (MP4)](assets/demo.mp4)
+
+## Screenshots
+
+![Live Call](assets/screenshots/live-call.png)
+
+| Fraud flow | Call summary |
+|---|---|
+| ![Fraud flow](assets/screenshots/live-call-flow.png) | ![Call summary](assets/screenshots/call-summary.png) |
+
+| Adversarial Tests | Benchmark |
+|---|---|
+| ![Adversarial Tests](assets/screenshots/adversarial-tests.png) | ![Benchmark](assets/screenshots/benchmark.png) |
+
+| Experiments | Scope & Limits |
+|---|---|
+| ![Experiments](assets/screenshots/experiments.png) | ![Scope & Limits](assets/screenshots/scope-limits.png) |
+
 ## Key results
 
 <!-- S:score -->

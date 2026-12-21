@@ -27,6 +27,7 @@ html, body, [data-testid="stAppViewContainer"]{
   font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
 }
 [data-testid="stHeader"]{ background: transparent !important; }
+[data-testid="stToolbar"]{ display:none !important; }
 [data-testid="stSidebar"]{
   background: #FFFFFF !important;
   border-right: 1px solid var(--line);
@@ -122,6 +123,8 @@ div[data-testid="stMarkdownContainer"] td{
 .sh-row.caller{ justify-content:flex-end; }
 .sh-bubble{ max-width: 78%; padding: 10px 14px; border-radius: 16px; font-size: 0.95rem; line-height:1.45; }
 .sh-bubble.caller{ background: var(--navy); color:#FFFFFF; border-bottom-right-radius: 5px; }
+.sh-bubble.caller div{ color:#FFFFFF !important; }
+.sh-bubble.caller .sh-who{ color: rgba(255,255,255,.72) !important; }
 .sh-bubble.agent{ background:#FFFFFF; color: var(--ink); border:1px solid var(--line); border-bottom-left-radius: 5px;
   box-shadow: 0 1px 2px rgba(11,27,43,.04); }
 .sh-who{ font-size: 0.7rem; font-weight: 700; letter-spacing:.08em; text-transform: uppercase; margin-bottom: 3px; opacity:.75; }
